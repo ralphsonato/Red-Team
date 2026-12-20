@@ -24,6 +24,11 @@ source ~/.zshrc
 
 Não precisa de `sudo`. As ferramentas ficam em `~/recon-toolkit/bin` e disponíveis no PATH do usuário.
 
+## Demonstração
+
+<img width="2560" height="1147" alt="image" src="https://github.com/user-attachments/assets/3e2f3f29-81c1-4af1-8c9d-6e3063690da6" />
+
+
 ## Fluxo de recon sugerido
 
 ```bash
