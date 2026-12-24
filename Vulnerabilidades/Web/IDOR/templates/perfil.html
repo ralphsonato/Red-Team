@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Meu Perfil</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = { darkMode: 'class' }
+    </script>
+</head>
+<body class="bg-gray-100 dark:bg-black min-h-screen flex items-center justify-center transition-colors">
+
+    <button id="botao-tema" class="fixed top-4 right-4 w-10 h-10 rounded-full bg-white dark:bg-gray-800 flex items-center justify-center shadow">
+        <span id="icone-tema">🌙</span>
+    </button>
+
+    <div class="bg-white dark:bg-gray-900 p-8 rounded-xl shadow-md w-80 text-center">
+        <h1 class="text-xl font-bold text-gray-800 dark:text-white mb-6">Bem-vindo, {{ nome }}</h1>
+
+        <a href="/logout" class="block bg-gray-800 dark:bg-white text-white dark:text-gray-900 py-2 rounded-lg hover:opacity-90">Sair</a>
+    </div>
+
+    <script src="{{ url_for('static', filename='theme.js') }}"></script>
+</body>
+</html>
